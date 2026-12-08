@@ -1,0 +1,6 @@
+{
+  "name": "NovaChat",
+  "description": "A fast, intelligent AI workspace powered by Gemini with streaming responses, file and image analysis, web search, voice input, and customizable response styles.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
